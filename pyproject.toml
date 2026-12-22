@@ -98,19 +98,19 @@ explicit = true
 
 [[tool.uv.index]]
 name = "dgl-cpu"
-url = "https://data.dgl.ai/wheels/torch-2.6/repo.html"
+url = "https://s3.us-west-2.amazonaws.com/dgl-data/wheels/torch-2.6/repo.html"
 format = "flat"
 explicit = true
 
 [[tool.uv.index]]
 name = "dgl-cu124"
-url = "https://data.dgl.ai/wheels/torch-2.6/cu124/repo.html"
+url = "https://s3.us-west-2.amazonaws.com/dgl-data/wheels/torch-2.6/cu124/repo.html"
 format = "flat"
 explicit = true
 
 [[tool.uv.index]]
 name = "dgl-cu118"
-url = "https://data.dgl.ai/wheels/torch-2.6/cu118/repo.html"
+url = "https://s3.us-west-2.amazonaws.com/dgl-data/wheels/torch-2.6/cu118/repo.html"
 format = "flat"
 explicit = true
 
